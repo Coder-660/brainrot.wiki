@@ -1,0 +1,1 @@
+### The BrainRot wiki official. Copyright 2025
